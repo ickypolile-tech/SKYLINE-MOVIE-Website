@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Kraven the Hunter",
+    "genre": "Action",
+    "year": 2024,
+    "image": "kraven.webp",
+    "description": "An action adventure featuring a hunter facing the world around him.",
+    "type": "Movie"
+  },
+  {
+    "id": 2,
+    "title": "Moana",
+    "genre": "Adventure",
+    "year": 2024,
+    "image": "moana.webp",
+    "description": "A young voyager sets out across the ocean on an unforgettable adventure.",
+    "type": "Movie"
+  },
+  {
+    "id": 3,
+    "title": "Ebenezer",
+    "genre": "Fantasy",
+    "year": 2025,
+    "image": "ebenezer.webp",
+    "description": "A mysterious festive fantasy featuring strange visitors and an unusual journey.",
+    "type": "Movie"
+  },
+  {
+    "id": 4,
+    "title": "Classic Stories",
+    "genre": "Drama",
+    "year": 2025,
+    "image": "classic-stories.webp",
+    "description": "A collection-inspired look at memorable stories from cinema.",
+    "type": "Collection"
+  },
+  {
+    "id": 5,
+    "title": "The Mask",
+    "genre": "Comedy",
+    "year": 1994,
+    "image": "mask-comedy.jpg",
+    "description": "A comedy favourite featuring a character with an extraordinary transformation.",
+    "type": "Movie"
+  },
+  {
+    "id": 6,
+    "title": "Coyote vs. Acme",
+    "genre": "Comedy",
+    "year": 2025,
+    "image": "coyote-vs-acme.webp",
+    "description": "A playful comedy adventure inspired by the classic cartoon world.",
+    "type": "Movie"
+  },
+  {
+    "id": 7,
+    "title": "Anaconda",
+    "genre": "Adventure",
+    "year": 2025,
+    "image": "anaconda.jpg",
+    "description": "A group of explorers find themselves in a wild jungle adventure.",
+    "type": "Movie"
+  },
+  {
+    "id": 8,
+    "title": "Hollywood Movies",
+    "genre": "Action",
+    "year": 2025,
+    "image": "hollywood-collection.webp",
+    "description": "Explore a selection of popular Hollywood-style movie adventures.",
+    "type": "Collection"
+  },
+  {
+    "id": 9,
+    "title": "Avatar: Fire and Ash",
+    "genre": "Fantasy",
+    "year": 2025,
+    "image": "avatar-fire-and-ash.jpg",
+    "description": "Return to the visually rich world of Pandora in a new chapter.",
+    "type": "Movie"
+  },
+  {
+    "id": 10,
+    "title": "He's on the Hit List",
+    "genre": "Action",
+    "year": 2025,
+    "image": "hit-list.webp",
+    "description": "An action-packed story of danger, pursuit and survival.",
+    "type": "Movie"
+  },
+  {
+    "id": 11,
+    "title": "Action Collection",
+    "genre": "Action",
+    "year": 2025,
+    "image": "action-collection.webp",
+    "description": "A collection of action movie imagery and adventure themes.",
+    "type": "Collection"
+  },
+  {
+    "id": 12,
+    "title": "Hexed",
+    "genre": "Fantasy",
+    "year": 2025,
+    "image": "hexed.webp",
+    "description": "A magical animated adventure filled with colourful characters and surprises.",
+    "type": "Movie"
+  }
+]

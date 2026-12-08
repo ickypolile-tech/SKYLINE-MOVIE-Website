@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKYLINE Browse</title>
+<style type="text/css">
+
+body {
+    background-color:black;
+    color:white;
+    font-family:Arial;
+    margin:0;
+}
+.header {
+    background-color:black;
+    color:gold;
+    width:90%;
+    margin-left:5%;
+    margin-top:20px;
+    padding:15px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px goldenrod;
+    box-sizing:border-box;
+}
+.header h1 {
+    color:gold;
+    letter-spacing:5px;
+}
+.nav {
+    text-align:center;
+    margin:20px auto;
+    width:90%;
+}
+.nav a {
+    display:inline-block;
+    color:gold;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 14px;
+}
+.nav a:hover {
+    color:white;
+}
+.one {
+    background-color:black;
+    color:white;
+    width:90%;
+    margin:35px auto;
+    padding:25px;
+    border:2px solid gold;
+    border-radius:15px;
+    box-shadow:0 8px 20px black;
+    box-sizing:border-box;
+    text-align:center;
+}
+.one h2 {
+    color:gold;
+}
+.one p {
+    font-size:14px;
+}
+.form-group {
+    text-align:left;
+    margin-top:20px;
+}
+label {
+    color:gold;
+    font-weight:bold;
+}
+input, select {
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    background-color:#222;
+    color:white;
+    border:1px solid gold;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+button, .button {
+    background-color:gold;
+    color:black;
+    font-weight:bold;
+    padding:12px;
+    width:100%;
+    margin-top:15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    box-sizing:border-box;
+}
+button:hover, .button:hover {
+    background-color:goldenrod;
+}
+.notice {
+    color:gold;
+    font-size:13px;
+}
+.movie-container {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:22px;
+    margin-top:25px;
+}
+.movie {
+    background-color:#171717;
+    width:200px;
+    padding:12px;
+    border:1px solid gold;
+    border-radius:10px;
+    box-sizing:border-box;
+    text-align:center;
+}
+.movie img {
+    width:100%;
+    height:270px;
+    object-fit:cover;
+    border-radius:7px;
+}
+.movie h3 {
+    color:gold;
+    font-size:16px;
+}
+.movie p {
+    font-size:13px;
+}
+.movie button {
+    margin-top:8px;
+}
+.search-area {
+    max-width:750px;
+    margin:20px auto;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+.search-area input, .search-area select {
+    flex:1;
+    min-width:180px;
+}
+footer {
+    background-color:black;
+    color:gold;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+    box-shadow:0 -2px 10px goldenrod;
+}
+.hero {
+    padding:45px 20px;
+    background-color:#17130a;
+}
+.hero h2 {
+    font-size:35px;
+}
+@media screen and (max-width:768px) {
+    .one {
+        width:85%;
+        margin:30px auto;
+    }
+    .header {
+        width:90%;
+        margin-left:5%;
+    }
+    .movie {
+        width:42%;
+    }
+    .movie img {
+        height:230px;
+    }
+}
+@media screen and (max-width:480px) {
+    .header {
+        width:94%;
+        margin-left:3%;
+    }
+    .header h1 {
+        font-size:22px;
+    }
+    .one {
+        width:92%;
+        padding:18px;
+        margin-top:30px;
+    }
+    input {
+        padding:10px;
+    }
+    .movie {
+        width:44%;
+        padding:8px;
+    }
+    .movie img {
+        height:185px;
+    }
+    .nav a {
+        padding:8px;
+        font-size:12px;
+    }
+    .hero h2 {
+        font-size:25px;
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="header">
+<h1>SKYLINE</h1>
+<p>YOUR WORLD. YOUR STORIES. YOUR SCREEN.</p>
+</div>
+<div class="nav">
+<a href="discover.html">HOME</a>
+<a href="browse.html">BROWSE</a>
+<a href="my-list.html">MY LIST</a>
+<a href="about.html">ABOUT</a>
+<a href="index.html">SIGN IN</a>
+</div>
+<div class="one">
+<h2>BROWSE MOVIES</h2>
+<p>Search the collection or select a genre.</p>
+<div class="search-area">
+<input type="text" id="searchInput" placeholder="Search for a movie...">
+<select id="genreFilter">
+<option value="all">All Genres</option>
+<option>Action</option><option>Adventure</option><option>Comedy</option>
+<option>Drama</option><option>Fantasy</option>
+</select>
+</div>
+<p class="notice" id="resultCount"></p>
+<div class="movie-container" id="movieList"></div>
+</div>
+<footer>
+<p>SKYLINE</p>
+<p>Your world. Your stories. Your screen.</p>
+<p>@Copyright 2026</p>
+</footer>
+<script>
+var movies = [{"id":1,"title":"Kraven the Hunter","genre":"Action","year":2024,"image":"kraven.webp","description":"An action adventure featuring a hunter facing the world around him.","type":"Movie"},{"id":2,"title":"Moana","genre":"Adventure","year":2024,"image":"moana.webp","description":"A young voyager sets out across the ocean on an unforgettable adventure.","type":"Movie"},{"id":3,"title":"Ebenezer","genre":"Fantasy","year":2025,"image":"ebenezer.webp","description":"A mysterious festive fantasy featuring strange visitors and an unusual journey.","type":"Movie"},{"id":4,"title":"Classic Stories","genre":"Drama","year":2025,"image":"classic-stories.webp","description":"A collection-inspired look at memorable stories from cinema.","type":"Collection"},{"id":5,"title":"The Mask","genre":"Comedy","year":1994,"image":"mask-comedy.jpg","description":"A comedy favourite featuring a character with an extraordinary transformation.","type":"Movie"},{"id":6,"title":"Coyote vs. Acme","genre":"Comedy","year":2025,"image":"coyote-vs-acme.webp","description":"A playful comedy adventure inspired by the classic cartoon world.","type":"Movie"},{"id":7,"title":"Anaconda","genre":"Adventure","year":2025,"image":"anaconda.jpg","description":"A group of explorers find themselves in a wild jungle adventure.","type":"Movie"},{"id":8,"title":"Hollywood Movies","genre":"Action","year":2025,"image":"hollywood-collection.webp","description":"Explore a selection of popular Hollywood-style movie adventures.","type":"Collection"},{"id":9,"title":"Avatar: Fire and Ash","genre":"Fantasy","year":2025,"image":"avatar-fire-and-ash.jpg","description":"Return to the visually rich world of Pandora in a new chapter.","type":"Movie"},{"id":10,"title":"He's on the Hit List","genre":"Action","year":2025,"image":"hit-list.webp","description":"An action-packed story of danger, pursuit and survival.","type":"Movie"},{"id":11,"title":"Action Collection","genre":"Action","year":2025,"image":"action-collection.webp","description":"A collection of action movie imagery and adventure themes.","type":"Collection"},{"id":12,"title":"Hexed","genre":"Fantasy","year":2025,"image":"hexed.webp","description":"A magical animated adventure filled with colourful characters and surprises.","type":"Movie"}];
+var savedKey = "skylineSavedMovies";
+function getSaved() {
+    try { return JSON.parse(localStorage.getItem(savedKey)) || []; }
+    catch(error) { return []; }
+}
+function addToList(id) {
+    var saved = getSaved();
+    if(!saved.includes(id)) {
+        saved.push(id);
+        localStorage.setItem(savedKey, JSON.stringify(saved));
+        alert("Added to My List!");
+    } else {
+        alert("This movie is already in My List.");
+    }
+    showMovies();
+}
+function showMovies() {
+    var search = document.getElementById("searchInput").value.toLowerCase();
+    var genre = document.getElementById("genreFilter").value;
+    var filtered = movies.filter(function(movie) {
+        return movie.title.toLowerCase().includes(search) &&
+        (genre === "all" || movie.genre === genre);
+    });
+    document.getElementById("resultCount").innerHTML = "Showing " + filtered.length + " movies.";
+    var output = "";
+    filtered.forEach(function(movie) {
+        output += '<div class="movie"><img src="images/'+movie.image+'" alt="'+movie.title+' poster"><h3>'+movie.title+'</h3><p>'+movie.genre+' | '+movie.year+'</p><p>'+movie.description+'</p><button onclick="addToList('+movie.id+')">ADD TO MY LIST</button></div>';
+    });
+    if(filtered.length === 0) output = '<p class="notice">No movies found. Try another search.</p>';
+    document.getElementById("movieList").innerHTML = output;
+}
+document.getElementById("searchInput").addEventListener("input", showMovies);
+document.getElementById("genreFilter").addEventListener("change", showMovies);
+showMovies();
+</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKYLINE Sign In</title>
+<style type="text/css">
+
+body {
+    background-color:black;
+    color:white;
+    font-family:Arial;
+    margin:0;
+}
+.header {
+    background-color:black;
+    color:gold;
+    width:90%;
+    margin-left:5%;
+    margin-top:20px;
+    padding:15px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px goldenrod;
+    box-sizing:border-box;
+}
+.header h1 {
+    color:gold;
+    letter-spacing:5px;
+}
+.nav {
+    text-align:center;
+    margin:20px auto;
+    width:90%;
+}
+.nav a {
+    display:inline-block;
+    color:gold;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 14px;
+}
+.nav a:hover {
+    color:white;
+}
+.one {
+    background-color:black;
+    color:white;
+    width:90%;
+    margin:35px auto;
+    padding:25px;
+    border:2px solid gold;
+    border-radius:15px;
+    box-shadow:0 8px 20px black;
+    box-sizing:border-box;
+    text-align:center;
+}
+.one h2 {
+    color:gold;
+}
+.one p {
+    font-size:14px;
+}
+.form-group {
+    text-align:left;
+    margin-top:20px;
+}
+label {
+    color:gold;
+    font-weight:bold;
+}
+input, select {
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    background-color:#222;
+    color:white;
+    border:1px solid gold;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+button, .button {
+    background-color:gold;
+    color:black;
+    font-weight:bold;
+    padding:12px;
+    width:100%;
+    margin-top:15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    box-sizing:border-box;
+}
+button:hover, .button:hover {
+    background-color:goldenrod;
+}
+.notice {
+    color:gold;
+    font-size:13px;
+}
+.movie-container {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:22px;
+    margin-top:25px;
+}
+.movie {
+    background-color:#171717;
+    width:200px;
+    padding:12px;
+    border:1px solid gold;
+    border-radius:10px;
+    box-sizing:border-box;
+    text-align:center;
+}
+.movie img {
+    width:100%;
+    height:270px;
+    object-fit:cover;
+    border-radius:7px;
+}
+.movie h3 {
+    color:gold;
+    font-size:16px;
+}
+.movie p {
+    font-size:13px;
+}
+.movie button {
+    margin-top:8px;
+}
+.search-area {
+    max-width:750px;
+    margin:20px auto;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+.search-area input, .search-area select {
+    flex:1;
+    min-width:180px;
+}
+footer {
+    background-color:black;
+    color:gold;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+    box-shadow:0 -2px 10px goldenrod;
+}
+.hero {
+    padding:45px 20px;
+    background-color:#17130a;
+}
+.hero h2 {
+    font-size:35px;
+}
+@media screen and (max-width:768px) {
+    .one {
+        width:85%;
+        margin:30px auto;
+    }
+    .header {
+        width:90%;
+        margin-left:5%;
+    }
+    .movie {
+        width:42%;
+    }
+    .movie img {
+        height:230px;
+    }
+}
+@media screen and (max-width:480px) {
+    .header {
+        width:94%;
+        margin-left:3%;
+    }
+    .header h1 {
+        font-size:22px;
+    }
+    .one {
+        width:92%;
+        padding:18px;
+        margin-top:30px;
+    }
+    input {
+        padding:10px;
+    }
+    .movie {
+        width:44%;
+        padding:8px;
+    }
+    .movie img {
+        height:185px;
+    }
+    .nav a {
+        padding:8px;
+        font-size:12px;
+    }
+    .hero h2 {
+        font-size:25px;
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="header">
+<h1>SKYLINE</h1>
+<p>YOUR WORLD. YOUR STORIES. YOUR SCREEN.</p>
+</div>
+<div class="one" style="width:420px;max-width:92%">
+<h2>WELCOME TO SKYLINE</h2>
+<p>Sign in to explore movies and entertainment.</p>
+<p class="notice">This is a demonstration form. No real account is created.</p>
+<form id="demoForm">
+<div class="form-group">
+<label>Display Name</label>
+<input type="text" id="demoName" placeholder="Enter your name" required minlength="2">
+</div>
+<div class="form-group">
+<label>Email Address</label>
+<input type="email" id="demoEmail" placeholder="Enter your email" required>
+</div>
+<button type="submit">CONTINUE</button>
+<p id="message" class="notice"></p>
+</form>
+</div>
+<div class="one">
+<h2>FEATURED MOVIES</h2>
+<div class="movie-container">
+<div class="movie"><img src="images/kraven.webp" alt="Kraven the Hunter poster"><h3>Kraven the Hunter</h3><p>Action</p></div>
+<div class="movie"><img src="images/moana.webp" alt="Moana poster"><h3>Moana</h3><p>Adventure</p></div>
+<div class="movie"><img src="images/ebenezer.webp" alt="Ebenezer poster"><h3>Ebenezer</h3><p>Fantasy</p></div>
+<div class="movie"><img src="images/hexed.webp" alt="Hexed poster"><h3>Hexed</h3><p>Animation</p></div>
+</div>
+</div>
+<footer>
+<p>SKYLINE</p>
+<p>Your world. Your stories. Your screen.</p>
+<p>@Copyright 2026</p>
+</footer>
+<script>
+document.getElementById("demoForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    var name = document.getElementById("demoName").value;
+    var email = document.getElementById("demoEmail").value;
+    if(name.length < 2 || !email.includes("@")) {
+        document.getElementById("message").innerHTML = "Please enter valid details.";
+    }
+    else {
+        document.getElementById("message").innerHTML = "Welcome to SKYLINE!";
+        setTimeout(function() {
+            window.location.href = "discover.html";
+        }, 1000);
+    }
+});
+</script>
+</body>
+</html>
